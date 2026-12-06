@@ -56,6 +56,8 @@ Welcome to my official repository! This workspace contains a collection of acade
 │   │   ├── 🌐 index.html
 │   │   ├── 🖼️ ss_1.png
 │   │   └── 🖼️ ss_2.png
+│   ├── 📁 StudentClub_Form
+│   │   └── 🌐 register_form.html
 │   └── 📁 ThemePage
 │       ├── 🖼️ image.png
 │       └── 🌐 theme_intro.html
