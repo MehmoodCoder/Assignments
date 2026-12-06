@@ -82,6 +82,7 @@ Welcome to my official repository! This workspace contains a collection of acade
 - **Assignment No. 1 — ThemePage (`ThemePage/theme_intro.html`):** A custom theme introduction webpage built with semantic formatting, external target-blank links, and an image tribute to my ideal leader, featuring clean code structure.
 - **Assignment No. 2 — SemanticTags (`SemanticTags/index.html`):** A bonus webpage showcasing discovered HTML5 semantic elements (`nav`, `header`) from live website sources backed by screenshots, complete with personal portfolio and GitHub links.
 - **Assignment No. 3 — RewrittenDivSoup (`RewrittenDivSoup/rewritten.html`):** A semantic restructuring exercise replacing unnecessary `<div>` soup containers with clean and proper HTML5 semantic tags (`header`, `nav`, `main`, `section`, `article`, `footer`).
+- **Assignment No. 4 — Club Registration Form (`club_registration.html`):** An original campus club registration form built with semantic grouping (`<fieldset>`, `<legend>`), `<label>` bindings, varied HTML5 input controls (`email`, `tel`, `date`, `number`, `radio`, `checkbox`, `<select>`, `<datalist>`, `<textarea>`), and form validation attributes without inline/embedded styles or scripts.
 
 ---
 
@@ -99,24 +100,6 @@ Welcome to my official repository! This workspace contains a collection of acade
 
 - 🔗 GitHub: [https://github.com/MehmoodCoder](https://github.com/MehmoodCoder)
 - 🌐 Portfolio: [My Portfolio Link](https://mh56-portfolio.vercel.app)
-
----
-
-## 📄 License
-
-This project is open-source and available under the **MIT License**.
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! If you'd like to improve the API, add new features, or optimize database queries, please feel free to submit a Pull Request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
 ---
 
