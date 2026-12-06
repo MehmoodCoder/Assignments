@@ -1,0 +1,191 @@
+<!-- Registration form for the Iqbal Town Campus Coding & Open Source Club, where students join weekly coding meetups, peer code reviews, and beginner workshops. -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Coding & Open Source Club Registration</title>
+  </head>
+  <body>
+    <h1>Iqbal Town Campus Coding &amp; Open Source Club</h1>
+    <p>
+      Fill out this form to register for the upcoming semester membership and
+      orientation session.
+    </p>
+
+    <form action="/register-club" method="post">
+      <fieldset>
+        <legend>Student Information</legend>
+
+        <p>
+          <label for="full-name">Full Name:</label><br />
+          <input
+            type="text"
+            id="full-name"
+            name="full_name"
+            placeholder="Enter your full name"
+            autocomplete="name"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="student-email">Student Email:</label><br />
+          <input
+            type="email"
+            id="student-email"
+            name="student_email"
+            placeholder="student@campus.edu.pk"
+            autocomplete="email"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="phone-number">Phone Number:</label><br />
+          <input
+            type="tel"
+            id="phone-number"
+            name="phone_number"
+            placeholder="03XX-XXXXXXX"
+            autocomplete="tel"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="birth-date">Date of Birth:</label><br />
+          <input type="date" id="birth-date" name="birth_date" required />
+        </p>
+
+        <p>
+          <label for="semester-year">Current Year / Semester:</label><br />
+          <input
+            type="number"
+            id="semester-year"
+            name="semester_year"
+            min="1"
+            max="5"
+            placeholder="1"
+            required
+          />
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Club Preferences</legend>
+
+        <p>
+          <label for="primary-track">Primary Track:</label><br />
+          <select id="primary-track" name="primary_track" required>
+            <option selected value="web-dev">Web Development</option>
+            <option value="python-data">Python &amp; Data</option>
+            <option value="dsa-problem-solving">
+              Data Structures &amp; Problem Solving
+            </option>
+            <option value="ui-ux">UI/UX &amp; Design</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="preferred-editor">Preferred Code Editor:</label><br />
+          <input
+            type="text"
+            id="preferred-editor"
+            name="preferred_editor"
+            list="editor-suggestions"
+            placeholder="Start typing or pick one"
+          />
+          <datalist id="editor-suggestions">
+            <option value="Visual Studio Code"></option>
+            <option value="Neovim"></option>
+            <option value="Sublime Text"></option>
+            <option value="IntelliJ IDEA"></option>
+          </datalist>
+        </p>
+
+        <p>Experience Level:</p>
+        <p>
+          <input
+            type="radio"
+            id="exp-beginner"
+            name="experience_level"
+            value="beginner"
+            required
+          />
+          <label for="exp-beginner">Beginner</label><br />
+
+          <input
+            type="radio"
+            id="exp-intermediate"
+            name="experience_level"
+            value="intermediate"
+          />
+          <label for="exp-intermediate">Intermediate</label><br />
+
+          <input
+            type="radio"
+            id="exp-advanced"
+            name="experience_level"
+            value="advanced"
+          />
+          <label for="exp-advanced">Advanced</label>
+        </p>
+
+        <p>Session Topics of Interest:</p>
+        <p>
+          <input
+            type="checkbox"
+            id="topic-git"
+            name="topics"
+            value="git-github"
+          />
+          <label for="topic-git">Git &amp; GitHub Workflows</label><br />
+
+          <input
+            type="checkbox"
+            id="topic-workshops"
+            name="topics"
+            value="weekend-workshops"
+          />
+          <label for="topic-workshops">Hands-on Weekend Workshops</label><br />
+
+          <input
+            type="checkbox"
+            id="topic-hackathons"
+            name="topics"
+            value="team-sprints"
+          />
+          <label for="topic-hackathons">Team Project Sprints</label>
+        </p>
+
+        <p>
+          <label for="goals-note">Why do you want to join?</label><br />
+          <textarea
+            id="goals-note"
+            name="goals_note"
+            rows="4"
+            cols="45"
+            placeholder="Share what you hope to build or learn"
+          ></textarea>
+        </p>
+      </fieldset>
+
+      <p>
+        <input
+          type="checkbox"
+          id="code-of-conduct"
+          name="code_of_conduct"
+          value="agreed"
+          required
+        />
+        <label for="code-of-conduct"
+          >I agree to follow the club code of conduct</label
+        >
+      </p>
+
+      <button type="submit">Submit Registration</button>
+    </form>
+  </body>
+</html>
